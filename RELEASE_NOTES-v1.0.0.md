@@ -61,4 +61,4 @@ el hash SHA-256 coincide.
 Software propietario. Todos los derechos reservados. Consulta `LICENSE` y
 `THIRD_PARTY_NOTICES.txt`.
 
-Hecho por **JMdev — Jorge Meraz** © 2026.
+Hecho por **JMdev** © 2026.

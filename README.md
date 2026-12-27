@@ -83,4 +83,4 @@ Para soporte, permisos de uso o reportes de errores, contacta al titular del pro
 
 Software propietario. Todos los derechos reservados. Consulta [LICENSE](LICENSE) y los avisos de componentes de terceros en [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-Hecho por **JMdev — Jorge Meraz** © 2026.
+Hecho por **JMdev** © 2026.
