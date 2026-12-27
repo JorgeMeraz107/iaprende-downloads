@@ -1,0 +1,25 @@
+AVISOS DE SOFTWARE DE TERCEROS
+IAprende 1.0.0
+
+IAprende se distribuye con los siguientes componentes de terceros. Las
+licencias de estos componentes se aplican únicamente a los componentes
+indicados y no modifican la licencia propietaria de IAprende.
+
+1. Electron
+   Copyright (c) Electron contributors
+   Copyright (c) 2013-2020 GitHub Inc.
+   Licencia: MIT.
+   Texto completo: licenses/Electron-LICENSE.txt
+
+2. Chromium
+   Copyright (c) The Chromium Authors.
+   Licencia: BSD de 3 cláusulas y otras licencias de código abierto.
+   Texto completo: https://chromium.googlesource.com/chromium/src/+/main/LICENSE
+
+3. Fuente Fredoka
+   Copyright 2016 The Fredoka Project Authors
+   (https://github.com/hafontia/Fredoka-One)
+   Licencia: SIL Open Font License, versión 1.1.
+   Texto completo: licenses/OFL-Fredoka.txt
+
+IAprende no reclama derechos de propiedad sobre estos componentes.
